@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá! 👋
 
-<!--
-**TechCarmoDeveloper/TechCarmoDeveloper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Ciências da Computação**, interessado em tecnologia e desenvolvimento de software.
 
-Here are some ideas to get you started:
+Atualmente, estou aprimorando meus conhecimentos em programação, explorando diferentes áreas da computação e desenvolvendo projetos para colocar em prática o que aprendo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Formação
+- Ciências da Computação.
+
+### 💻 Interesses
+- Desenvolvimento de software.
+- Tecnologia e inovação.
+- Aprendizado contínuo.
+
+### 🚀 Objetivos
+Construir uma base sólida em programação, desenvolver projetos práticos e conquistar uma oportunidade de estágio na área de tecnologia.
